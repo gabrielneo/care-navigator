@@ -1,6 +1,6 @@
 {
- "dataVersion": "2026.11.27-2",
- "builtAt": "2026-11-26T17:34:55+00:00",
+ "dataVersion": "2026.12.07-1",
+ "builtAt": "2026-12-07T09:20:33+00:00",
  "curatedHash": "9d5dee0bb1948fef20e933a154bb59e799a9926a42d3c3eedd7ea1f3c3d9fe05",
  "sources": [
   {
@@ -399,21 +399,22 @@
  "files": {
   "rules.json": "5f59a09a6c0c097d925344bd95c83ae1b75e4c5735831f9cf30d9627302265f4",
   "contacts.json": "44edb74ca6d3d816693ff23e69ef97144f57e1720cb7936de8df95eded769d35",
-  "places.json": "2d789de5cf2255d2eb275285efcb3108b51b6e0191bd9dde0b38014203bed8d0",
-  "sectors.json": "27500e57c4319c56b96939968ad183e2ef538af68b47351893fe6b4b99a207c3"
+  "places.json": "9cf2bdebd6f893e6b4a0e4d02181fc221e787b1c517089de8ad9883eb3acb690",
+  "sectors.json": "2e4d42c513950e23d5599d73cdf3c1f8ef5e4baa6fabf4ae76a4f151ca7acc57"
  },
  "sizes": {
   "rules.json": 8736,
   "contacts.json": 2122,
-  "places.json": 6343,
-  "sectors.json": 965
+  "places.json": 6234,
+  "sectors.json": 957
  },
  "warnings": [
   "price home_personal_care (high) comes from an aggregator (agg_misslobang); check the provider's page",
   "price medical_escort (high) comes from an aggregator (agg_thebestsingapore); check the provider's page",
   "price meals_on_wheels (high) comes from an aggregator (agg_thebestsingapore); check the provider's page",
   "price respite (high) comes from an aggregator (agg_thebestsingapore); check the provider's page",
-  "78 open-data places were last edited over 24 months ago",
+  "official page did not return HTTP 200 after retries: https://www.msf.gov.sg/what-we-do/comcare",
+  "official page did not return HTTP 200 after retries: https://www.msf.gov.sg/what-we-do/opg/lasting-power-of-attorney",
   "official page did not return HTTP 200 after retries: https://www.nhghealth.com.sg/nhg-polyclinics"
  ]
 }
